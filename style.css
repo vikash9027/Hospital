@@ -1,0 +1,102 @@
+body{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header{
+    height: 80px;
+    width: 100%;
+    background-color: rgb(32, 90, 32);
+}
+.logo{
+    display: flex;
+    gap: 300px;
+}
+.links ul{
+   display: flex;
+   margin-top: 40px;
+   gap: 80px;
+   list-style: none;
+   text-decoration: none;
+}
+.links ul a {
+    text-decoration: none;
+    color: #000;
+}
+
+.Contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    width: 100%;
+    background-color: rgb(0, 162, 255);
+}
+.p{
+    padding-top: 40px;
+    margin-left: 100px;
+}
+.p a{
+    text-decoration: none;
+}
+.icons{
+ display: flex;
+
+}
+.images{
+    width:300px;
+     margin: auto;
+}
+.images img{
+    margin-left: 100px;
+}
+form{
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgb(98, 99, 138);
+    height: 180vh;
+    width: 50vw;
+}
+
+    
+
+.container input{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    /* margin: 20px 0px; */
+    width: 100%;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    border: 1px solid gray;
+}
+#msg{
+    height: 60px;
+}
+#submit{
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: orangered;
+    color: white;
+    cursor: pointer;
+    
+}
+#para{
+    font-weight: bolder;
+}
+#para a {
+    color: rgb(190, 128, 105);
+}
+
+.security{
+    height: 40vh;
+    font-weight: 100%;
+    background-color: aquamarine;
+    margin: 20px;
+}
+
+
+
+ 
